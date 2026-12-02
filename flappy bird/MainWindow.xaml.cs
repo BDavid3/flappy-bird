@@ -21,6 +21,7 @@ namespace flappy_bird
         private double spawnTimer = 0;
         private double rainDropTimer = 0;
         private int counter = 0;
+        private int hitCounter = 0;
         private bool isGameOver = false;
         private bool HasScored = false;
         private List<Rectangle> pipes = new List<Rectangle>();
@@ -49,7 +50,7 @@ namespace flappy_bird
             }
 
             if (hitsRainDrop())
-                velocity += 5;
+                hitCounter += 1;
 
             // Collision
             if (yAxis >= 550)
@@ -65,9 +66,19 @@ namespace flappy_bird
             }
 
             // Jump
-            if (Keyboard.IsKeyDown(Key.Space))
+            if (Keyboard.IsKeyDown(Key.Space) && hitCounter < 3)
             {
                 velocity = -5;
+            }
+
+            if (Keyboard.IsKeyDown(Key.Space) && hitCounter > 5)
+            {
+                velocity = -4;
+            }
+
+            if (Keyboard.IsKeyDown(Key.Space) && hitCounter > 10)
+            {
+                velocity = -3;
             }
 
             // Gravity
@@ -143,7 +154,7 @@ namespace flappy_bird
                 pipes.Clear();
                 rains.Clear();
                 rainVelocities.Clear();
-
+                hitCounter = 0;
                 velocity = 0;
                 yAxis = 100;
                 spawnTimer = 0;
