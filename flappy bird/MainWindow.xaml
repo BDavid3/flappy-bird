@@ -14,12 +14,13 @@
         <Canvas x:Name="MainCanvas"
                 Width="800"
                 Height="600">
-            
+
+
             <Canvas.Background>
                 <ImageBrush ImageSource="/Images/Background.jpeg"
                             Stretch="UniformToFill"/>
             </Canvas.Background>
-
+            
             <Rectangle x:Name="Bird"
                        Panel.ZIndex="0"
                        Width="30"
@@ -27,7 +28,7 @@
                        Canvas.Top="100"
                        Canvas.Left="100">
                 <Rectangle.Fill>
-                    <ImageBrush ImageSource="/Images/Bird.jfif"/>
+                    <ImageBrush ImageSource="/Images/Bird.png"/>
                 </Rectangle.Fill>
             </Rectangle>    
             <TextBox x:Name="txtBox"

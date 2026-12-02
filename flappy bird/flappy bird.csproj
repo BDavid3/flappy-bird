@@ -11,22 +11,21 @@
 
   <ItemGroup>
     <None Remove="Images\Background.jpeg" />
-    <None Remove="Images\Bird.jfif" />
-    <None Remove="Images\Pipe.jpeg" />
-    <None Remove="Images\Rain.jpeg" />
+    <None Remove="Images\Bird.png" />
+    <None Remove="Images\Rain.png" />
   </ItemGroup>
 
   <ItemGroup>
     <Resource Include="Images\Background.jpeg">
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Resource>
-    <Resource Include="Images\Bird.jfif">
+    <Resource Include="Images\Bird.png">
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Resource>
-    <Resource Include="Images\Pipe.jpeg">
+    <Resource Include="Images\Pipe.png">
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Resource>
-    <Resource Include="Images\Rain.jpeg">
+    <Resource Include="Images\Rain.png">
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Resource>
   </ItemGroup>

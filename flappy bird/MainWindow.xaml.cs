@@ -176,7 +176,8 @@ namespace flappy_bird
             var emptySpace = random.Next(75,125);
 
             var pipeImage = new BitmapImage(
-            new Uri("pack://application:,,,/Images/Pipe.jpeg")
+            new Uri("pack://application:,,,/Images/Pipe.png",
+            UriKind.Absolute)
             );
 
             var topPipe = new Rectangle
@@ -189,7 +190,7 @@ namespace flappy_bird
                 }
             };
 
-            var BottomPipe = new Rectangle
+             var BottomPipe = new Rectangle
             {
                 Width = 50,
                 Height = MainCanvas.Height - (heightTop + emptySpace),
@@ -233,8 +234,9 @@ namespace flappy_bird
 
         public void randomRainSpawn()
         {
-            var rainImage = new BitmapImage(
-            new Uri("pack://application:,,,/Images/Rain.jpeg")
+              var rainImage = new BitmapImage(
+            new Uri("pack://application:,,,/Images/Rain.png",
+            UriKind.Absolute)
             );
 
             double randomXValue = random.Next(0, (int)MainCanvas.Width - 5);
