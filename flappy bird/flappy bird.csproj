@@ -10,24 +10,17 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <None Remove="Images\Background.jpeg" />
-    <None Remove="Images\Bird.png" />
-    <None Remove="Images\Rain.png" />
+    <None Remove="Images\Background.jpg" />
   </ItemGroup>
 
   <ItemGroup>
-    <Resource Include="Images\Background.jpeg">
-      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
-    </Resource>
-    <Resource Include="Images\Bird.png">
-      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
-    </Resource>
-    <Resource Include="Images\Pipe.png">
-      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
-    </Resource>
-    <Resource Include="Images\Rain.png">
-      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
-    </Resource>
+    <Resource Include="Images\Background.jpg" />
+    <None Remove="Images\Rain.png" />
+    <Resource Include="Images\Rain.png" />
+    <None Remove="Images\Pipe.png" />
+    <Resource Include="Images\Pipe.png" />
+    <None Remove="Images\Bird.png" />
+    <Resource Include="Images\Bird.png" />
   </ItemGroup>
 	
 	
